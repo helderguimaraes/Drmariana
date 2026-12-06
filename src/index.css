@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+
+  /* Verde menta — cor principal, igual ao dente da logo (versão final) */
+  --color-mint-50: #eef8f3;
+  --color-mint-100: #d7efe3;
+  --color-mint-200: #b2dfc9;
+  --color-mint-300: #87c8ab;
+  --color-mint-400: #62b28f;
+  --color-mint-500: #4a9d7c;
+  --color-mint-600: #3a8265;
+  --color-mint-700: #2f6853;
+  --color-mint-800: #285444;
+  --color-mint-900: #224639;
+
+  /* Rosa blush — cor de apoio, igual aos detalhes da logo */
+  --color-blush-50: #fdf3f1;
+  --color-blush-100: #fae3df;
+  --color-blush-200: #f5c9c3;
+  --color-blush-300: #efa8a0;
+  --color-blush-400: #e58e85;
+  --color-blush-500: #d97a71;
+  --color-blush-600: #c46259;
+
+  /* Bege quente — fundos suaves */
+  --color-areia-50: #fbf8f1;
+  --color-areia-100: #f6efe2;
+  --color-areia-200: #eee1cb;
+  --color-areia-300: #e3cfac;
+
+  /* Marrom cacau — textos, igual ao nome na logo */
+  --color-cacau-400: #8a7666;
+  --color-cacau-500: #6f5b4b;
+  --color-cacau-600: #584739;
+  --color-cacau-700: #46382d;
+  --color-cacau-800: #392d24;
+  --color-cacau-900: #2e241c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white font-sans text-cacau-800 antialiased;
+}
+
+::selection {
+  background: var(--color-mint-200);
+  color: var(--color-cacau-900);
+}
