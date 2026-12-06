@@ -37,8 +37,8 @@ export default function Hero() {
         <div className="relative">
           <div className="overflow-hidden rounded-[2rem] bg-white shadow-xl ring-1 ring-areia-200">
             <img
-              src="/logo.svg"
-              alt={`Logo ${SITE.nome} — ${SITE.titulo}`}
+              src="/ilustracao-hero.svg"
+              alt="Ilustração: a Dra. Mariana cuidando de um dente sorridente"
               className="h-auto w-full object-cover"
             />
           </div>
