@@ -3,7 +3,7 @@ import { CONTATO, SITE } from '../lib/site-data'
 const CANAIS = [
   {
     rotulo: 'WhatsApp',
-    valor: CONTATO.whatsappExibicao,
+    valor: 'Atendimento pessoal e direto',
     acao: 'Chamar no WhatsApp',
     href: CONTATO.whatsappUrl,
     icone: '💬',
@@ -21,13 +21,6 @@ const CANAIS = [
     acao: null,
     href: null,
     icone: '📍',
-  },
-  {
-    rotulo: 'Horário de atendimento',
-    valor: CONTATO.horario,
-    acao: null,
-    href: null,
-    icone: '🕐',
   },
 ]
 
@@ -48,7 +41,7 @@ export default function Contato() {
           </p>
         </div>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {CANAIS.map((canal) => (
             <div
               key={canal.rotulo}
@@ -82,7 +75,7 @@ export default function Contato() {
             rel="noreferrer"
             className="inline-block rounded-full bg-white px-8 py-4 text-lg font-bold text-mint-800 shadow-lg transition hover:bg-mint-100"
           >
-            Agendar pelo WhatsApp — {CONTATO.whatsappExibicao}
+            Agendar pelo WhatsApp
           </a>
         </div>
       </div>

@@ -2,8 +2,8 @@
  * Dados do site — Dra. Mariana Santos — Odontologia
  *
  * Dados reais já confirmados (06/12/2026): WhatsApp, Instagram, cidade e CRO.
- * Ainda sem confirmar — seguem como "[a definir]": endereço completo
- * e horário de atendimento. Nunca inventar esses dados.
+ * Ainda sem confirmar — segue como "[a definir]": endereço completo.
+ * Nunca inventar esses dados.
  */
 
 export const SITE = {
@@ -22,8 +22,6 @@ export const SITE = {
 export const CONTATO = {
   /** Número do WhatsApp com DDD, só dígitos. */
   whatsappNumero: '5534996770317',
-  /** Número formatado para exibição. */
-  whatsappExibicao: '+55 34 99677-0317',
   /** Link do WhatsApp. */
   whatsappUrl: 'https://wa.me/5534996770317',
   /** Endereço do consultório — ainda não informado. */
@@ -36,8 +34,6 @@ export const CONTATO = {
   instagramUrl: 'https://www.instagram.com/dra.marianassantos_/',
   /** Número do CRO — confirmado pelo Helder em 06/12/2026. */
   cro: 'CRO-MG 47729',
-  /** Horário de atendimento — ainda não informado. */
-  horario: '[a definir]',
 } as const
 
 /** O botão de agendamento só vira um link real quando o WhatsApp for definido. */

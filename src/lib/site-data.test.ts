@@ -10,7 +10,6 @@ describe('dados do site', () => {
   test('WhatsApp real está configurado com link wa.me', () => {
     expect(whatsappDefinido).toBe(true)
     expect(CONTATO.whatsappNumero).toBe('5534996770317')
-    expect(CONTATO.whatsappExibicao).toBe('+55 34 99677-0317')
     expect(CONTATO.whatsappUrl).toBe('https://wa.me/5534996770317')
   })
 
@@ -27,9 +26,8 @@ describe('dados do site', () => {
     expect(CONTATO.cro).toBe('CRO-MG 47729')
   })
 
-  test('endereço completo e horário seguem como [a definir] — nunca inventados', () => {
+  test('endereço completo segue como [a definir] — nunca inventado', () => {
     expect(CONTATO.endereco).toBe('[a definir]')
-    expect(CONTATO.horario).toBe('[a definir]')
   })
 
   test('seis serviços cadastrados', () => {
