@@ -23,9 +23,12 @@ describe('dados do site', () => {
     expect(CONTATO.cidade).toBe('Prata, Minas Gerais')
   })
 
-  test('endereço completo, CRO e horário seguem como [a definir] — nunca inventados', () => {
+  test('CRO real está configurado (confirmado pelo Helder)', () => {
+    expect(CONTATO.cro).toBe('CRO-MG 47729')
+  })
+
+  test('endereço completo e horário seguem como [a definir] — nunca inventados', () => {
     expect(CONTATO.endereco).toBe('[a definir]')
-    expect(CONTATO.cro).toBe('[a definir]')
     expect(CONTATO.horario).toBe('[a definir]')
   })
 
