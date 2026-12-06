@@ -10,7 +10,7 @@ export default function Footer() {
         <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
           <div className="flex items-center gap-3">
             <img
-              src="/logo.webp"
+              src="/logo.svg"
               alt={`Logo ${SITE.nome} — ${SITE.titulo}`}
               className="h-14 w-14 rounded-full object-cover ring-2 ring-mint-500"
             />

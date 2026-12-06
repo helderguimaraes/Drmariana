@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" role="img" aria-label="Dra. Mariana Santos — Odontologia">
+  <rect width="600" height="520" fill="#ffffff"/>
+  <!-- Tooth symbol -->
+  <g fill="none" stroke="#57A184" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300,72 C322,46 366,46 390,76 C414,106 414,160 404,206 C397,241 387,276 377,306 C370,327 350,327 344,306 C336,279 322,263 300,263 C278,263 264,279 256,306 C250,327 230,327 223,306 C213,276 203,241 196,206 C186,160 186,106 210,76 C234,46 278,46 300,72 Z"/>
+    <path d="M258,142 Q300,162 342,142" stroke-width="7"/>
+  </g>
+  <!-- Leaves -->
+  <g fill="#57A184">
+    <ellipse cx="196" cy="66" rx="20" ry="9" transform="rotate(-38 196 66)"/>
+    <ellipse cx="222" cy="48" rx="20" ry="9" transform="rotate(-18 222 48)"/>
+    <ellipse cx="404" cy="66" rx="20" ry="9" transform="rotate(38 404 66)"/>
+    <ellipse cx="380" cy="48" rx="20" ry="9" transform="rotate(18 380 48)"/>
+  </g>
+  <g fill="#E5A3A3">
+    <ellipse cx="196" cy="252" rx="18" ry="8" transform="rotate(-32 196 252)"/>
+    <ellipse cx="210" cy="282" rx="18" ry="8" transform="rotate(-58 210 282)"/>
+    <ellipse cx="404" cy="252" rx="18" ry="8" transform="rotate(32 404 252)"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="300" y="412" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" fill="#5B4636">Dra. Mariana Santos</text>
+  <text x="300" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="10" fill="#E5A3A3">ODONTOLOGIA</text>
+</svg>

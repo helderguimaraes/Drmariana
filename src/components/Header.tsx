@@ -14,7 +14,7 @@ export default function Header() {
       <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-4 sm:px-6">
         <a href="#inicio" className="flex items-center gap-3">
           <img
-            src="/logo.webp"
+            src="/logo.svg"
             alt={`Logo ${SITE.nome} — ${SITE.titulo}`}
             className="h-12 w-12 rounded-full object-cover ring-2 ring-mint-200"
           />
